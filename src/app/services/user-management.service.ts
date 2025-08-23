@@ -9,6 +9,8 @@ import { UserRequestInterface } from '../interfaces/user-request.interface';
   providedIn: 'root'
 })
 export class UserManagementService {
+
+  test:string = 'snorhkalutyun';
   
   constructor(private http: HttpClient) { }
 
